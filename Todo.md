@@ -1,1 +1,2 @@
-- [x] sample Todo
+- [x] sample Done
+- [ ] sample ToDo
