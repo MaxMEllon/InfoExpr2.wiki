@@ -10,7 +10,7 @@
 - [ ] Menu画面の実装(必須)
 - [ ] {tsujiken} Barのバリエーションの増加(必須)
   - [x] {tsujiken} 高速で短いバー
-  - [ ] {tsujiken} 低速で長いバー
+  - [x] {tsujiken} 低速で長いバー
 - [ ] {tsujiken} Barのスレッドによる滑らかな移動の実装(任意)
 - [ ] {tsujiken} Barの動きに合わせたBallの加速度の増加(任意)
 - [ ] {ker2357} Ballのバリエーションの増加(必須)
