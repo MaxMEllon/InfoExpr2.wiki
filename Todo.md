@@ -32,8 +32,11 @@
 - [ ] リプレイの実装(任意)
 - [ ] Pause機能の実装(任意)
 - [ ] エンディングの実装
-- [ ] htmlページの作成
+- [x] {tsujiken} htmlページの作成
+- [ ] {tsujiken} menu画面の作成
+
 
 # Bugs
 
-- [ ] Fieldコンストラクタの余計な引数 Graphics g の削除 
+- [x] {tsujiken} Fieldコンストラクタの余計な引数 Graphics g の削除 
+- [ ] #1 ボールの消失
