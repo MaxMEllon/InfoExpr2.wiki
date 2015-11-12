@@ -39,4 +39,4 @@
 # Bugs
 
 - [x] {tsujiken} Fieldコンストラクタの余計な引数 Graphics g の削除 
-- [ ] [#14](../issues/14) ボールの消失
+- [x] {tsujiken} [#14](../issues/14) ボールの消失
