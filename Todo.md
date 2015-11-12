@@ -47,6 +47,5 @@
 
 # Fixed
 
-- [x] {tsujiken} Fieldコンストラクタの余計な引数 Graphics g の削除 
 - [x] {tsujiken} [#14](../issues/14) ボールの消失
 - [x] {joniy} [#15](../issues/15) BGM、効果音追加がならない
