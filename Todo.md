@@ -4,25 +4,17 @@
 - - -
 
 # TODO
-- [x] Gitterへの招待
-- [x] Slackへの招待
 - [ ] スマッシュショットの実装(任意)
 - [ ] Menu画面の実装(必須)
 - [ ] {tsujiken} Barのバリエーションの増加(必須)
-  - [x] {tsujiken} 高速で短いバー
-  - [x] {tsujiken} 低速で長いバー
 - [ ] ~~{tsujiken} Barのスレッドによる滑らかな移動の実装(任意)~~
 - [ ] ~~{tsujiken} Barの動きに合わせたBallの加速度の増加(任意)~~
 - [ ] {ker2357} Ballのバリエーションの増加(必須)
   - [ ] 粘着(任意)
-  - [x] {ker2357} 重力(必須)
-  - [x] {ker2357} 高速(必須)
   - [ ] 跳ね返り方をランダム(任意)
 - [ ] {joniy}Itemの実装(必須)
   - [ ] {joniy}Itemの発動(必須)
-- [x] {joniy} BGMの実装(必須)
 - [ ] 跳ね返り時の効果音
-- [x] {mille} フィールドのバリデーション追加(背景)(任意)
 - [ ] ステージの実装(任意)
   - ex. 1つのステージに複数のフィールド(任意)
 - [ ] 敵キャラの実装(任意)
@@ -31,13 +23,29 @@
   - [ ] 壊した数でスコア獲得(任意)
   - [ ] プレイヤーのライフの実装(任意)
 - [ ] リプレイの実装(任意)
-- [x] {joniyjoniy}Pause機能の実装(任意)
 - [ ] {mille}エンディングの実装
-- [x] {tsujiken} htmlページの作成
 - [ ] {tsujiken} menu画面の作成
 
+# DONE
 
-# Bugs
+- [x] {tsujiken} htmlページの作成
+- [x] {joniyjoniy}Pause機能の実装(任意)
+- [x] {mille} フィールドのバリデーション追加(背景)(任意)
+- [x] {joniy} BGMの実装(必須)
+- [x] Gitterへの招待
+- [x] Slackへの招待
+- Ballのバリエーション
+  - [x] {ker2357} 重力(必須)
+  - [x] {ker2357} 高速(必須)
+- Barのバリエーション
+  - [x] {tsujiken} 高速で短いバー
+  - [x] {tsujiken} 低速で長いバー
+
+# Bug
+
+- none
+
+# Fixed
 
 - [x] {tsujiken} Fieldコンストラクタの余計な引数 Graphics g の削除 
 - [x] {tsujiken} [#14](../issues/14) ボールの消失
