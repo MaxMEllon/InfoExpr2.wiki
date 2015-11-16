@@ -31,7 +31,7 @@
 - [x] {tsujiken} htmlページの作成
 - [x] {joniyjoniy}Pause機能の実装(任意)
 - [x] {mille} フィールドのバリデーション追加(背景)(任意)
-- [x] {joniy} BGMの実装(必須)
+- [x] {joniyjoniy} BGMの実装(必須)
 - [x] Gitterへの招待
 - [x] Slackへの招待
 - Ballのバリエーション
