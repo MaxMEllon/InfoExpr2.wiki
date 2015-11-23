@@ -66,6 +66,7 @@
   - [x] {tsujiken} 高速で短いバー
   - [x] {tsujiken} 低速で長いバー
 - [x] {mille}エンディングの実装
+- [x] {joniyjoniy, tsujiken} とりあいずのライフ実装
 
 # Bug
 
