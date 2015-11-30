@@ -15,7 +15,6 @@
 - [ ] {joniyjoniy}Itemの実装(必須)
   - [ ] {joniyjoniy}Itemの発動(必須)
   - [ ] {joniyjoniy}Itemのバリエーション(任意)
-- [ ] 跳ね返り時の効果音
 - [ ] ステージの実装(任意)
   - ex. 1つのステージに複数のフィールド(任意)
 - [ ] 敵キャラの実装(任意)
@@ -57,6 +56,7 @@
 - [x] {joniyjoniy}Pause機能の実装(任意)
 - [x] {mille} フィールドのバリデーション追加(背景)(任意)
 - [x] {joniyjoniy} BGMの実装(必須)
+- [x] {mile} 跳ね返り時の効果音
 - [x] Gitterへの招待
 - [x] Slackへの招待
 - Ballのバリエーション
@@ -66,7 +66,7 @@
   - [x] {tsujiken} 高速で短いバー
   - [x] {tsujiken} 低速で長いバー
 - [x] {mille}エンディングの実装
-- [x] {joniyjoniy, tsujiken} とりあいずのライフ実装
+- [x] {joniyjoniy, tsujiken} とりあえずのライフ実装
 
 # Bug
 
